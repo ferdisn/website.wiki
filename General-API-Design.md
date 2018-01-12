@@ -15,4 +15,4 @@ Modules available:
 
 | Module | ... |
 | ------------- | ------------- |
-| Member Management | /members |
+| Member Management | /member |
