@@ -2,7 +2,7 @@
 
 Endpoint should form
 
-`$WEBSITE/$API_VER/$ENDPOINT`
+`$WEBSITE/api/$API_VER/$ENDPOINT`
 
 Currently:
 
