@@ -1,7 +1,5 @@
 # API Design
-
-Endpoint should form
-
+Endpoint should form:
 `$WEBSITE/api/$API_VER/$ENDPOINT`
 
 Currently:
@@ -9,10 +7,10 @@ Currently:
 | Variable | Value |
 | ------------- | ------------- |
 | $WEBSITE | http://staging.paragita.com |
-| $API_VER | /v1.0 |
+| $API_VER | v1.0 |
 
 Modules available:
 
 | Module | $ENDPOINT |
 | ------------- | ------------- |
-| Member Management | /member |
+| Member Management | member |
