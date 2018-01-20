@@ -13,6 +13,6 @@ Currently:
 
 Modules available:
 
-| Module | ... |
+| Module | $ENDPOINT |
 | ------------- | ------------- |
 | Member Management | /member |
