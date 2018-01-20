@@ -1,6 +1,8 @@
 [[Home]]
 
-
-* [General API Design](General-API-Design "popup")
-* [Member Management](Member-Management "popup")
-** [Git branch](Git-Branch "popup")
+* General Design
+  * [API Design](API-Design "popup")
+  * [Git branch](Git-Branch "popup")
+* Modules
+  * [Member Management](Member-Management "popup")
+  
