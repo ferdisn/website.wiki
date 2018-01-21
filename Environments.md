@@ -1,6 +1,6 @@
 # Environments
-
-## Production
+## Paragita
+### Production
 |Property|Value|
 |-|-|
 |Site|[[https://www.paragita.com]]|
@@ -10,7 +10,7 @@
 |User|paragita_prod|
 |Branch|master|
 
-## Simulation
+### Simulation
 |Property|Value|
 |-|-|
 |Site|[[https://sim.paragita.com]]|
@@ -19,7 +19,7 @@
 |Schema|simulation|
 |User|paragita_sim|
 |Branch|simulation|
-## Testing
+### Testing
 |Property|Value|
 |-|-|
 |Site|[[https://test.paragita.com]]|
@@ -28,7 +28,7 @@
 |Schema|testing|
 |User|paragita_test|
 |Branch|testing|
-## Development
+### Development
 |Property|Value|
 |-|-|
 |Site|[[https://devel.paragita.com]]|
