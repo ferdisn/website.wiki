@@ -1,4 +1,5 @@
 # API Design
+## Paragita
 Endpoint should form:
 `$WEBSITE/api/$API_VER/$ENDPOINT`
 
