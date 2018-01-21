@@ -15,6 +15,9 @@
 |-|-|
 |Site|[[https://sim.paragita.com]]|
 |Physical|bellatrix.pojoksantai.com|
+|Database|paragita|
+|Schema|simulation|
+|User|paragita_sim|
 |Branch|master|
 ## Testing
 |Property|Value|
