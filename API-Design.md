@@ -12,6 +12,7 @@ Currently:
 
 Modules available:
 
-| Module | $ENDPOINT |
-| ------------- | ------------- |
-| Member Management | member |
+| Module | $ENDPOINT | Desc|
+| ------------- | ------------- |-|
+| Member Management | member | Member management|
+| Event Management | event | Rehearsal, concert, job|
