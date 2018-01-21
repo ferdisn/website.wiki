@@ -1,7 +1,8 @@
 # Git Branch Workflow
 |Branch|Description|
 |---|---|
-|master|Live Application|  
-|theme|Only for HTML,CSS,JS development|
-|testing|Testing ground|
+|master|Production application|
+|simulation|Preproduction application|
+|testing|Testing branch|
+|theme-devel|Only for HTML,CSS,JS development|
 |development|Main development branch|
