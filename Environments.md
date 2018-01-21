@@ -5,8 +5,9 @@
 |-|-|
 |Site|[[https://www.paragita.com]]|
 |Physical|bellatrix.pojoksantai.com|
-|Database|bellatrix.pojoksantai.com|
-|Schema|
+|Database|paragita|
+|Schema|production|
+|User|paragita_prod|
 |Branch|master|
 
 ## Simulation
