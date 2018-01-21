@@ -3,12 +3,14 @@
 ### Production
 |Property|Value|
 |-|-|
-|Site|[[https://www.paragita.com]]|
+|Site|[[https://kami.paragita.com]]|     
 |Physical|bellatrix.pojoksantai.com|
 |Database|paragita|
 |Schema|production|
 |User|paragita_prod|
 |Branch|master|
+
+Sitenya belum jelas mau yang mana.
 
 ### Simulation
 |Property|Value|
