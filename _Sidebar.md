@@ -7,5 +7,5 @@
     * [Let's Encrypt Workflow](Let's-Encrypt-Workflow "popup")
 * Paragita Modules
   * [Member Management](Member-Management "popup")
-
+    * [Rights Management](Rights-Management "popup")
   
