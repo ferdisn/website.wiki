@@ -4,3 +4,4 @@
 |https://wavecell.com/|350| #N/A |
 |https://raja-sms.com/sms-masking/|lihat di kiri|#N/A|
 |https://www.gosmsgateway.com/prices.php| mahal | Mesti paketan |
+|https://www.aksimaya.co.id/smsgateway/| murah ni | bisa per 3 bulan |
