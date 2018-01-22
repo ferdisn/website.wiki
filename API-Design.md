@@ -7,7 +7,7 @@ Currently:
 
 | Variable | Value |
 | ------------- | ------------- |
-| $WEBSITE | http://staging.paragita.com |
+| $WEBSITE | http://devel.paragita.com |
 | $API_VER | v1.0 |
 
 Modules available:
