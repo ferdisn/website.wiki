@@ -1,2 +1,2 @@
-1. Email must be verified.
+1. Email must be verified. http://bensmith.io/email-verification-with-laravel
 2. Phone number may not be verified.
