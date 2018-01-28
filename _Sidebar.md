@@ -10,4 +10,4 @@
 * Paragita Modules
   * [Member Management](Member-Management "popup")
     * [Rights Management](Rights-Management "popup")
-  
+  * [Event Management](Event-Management "popup")
