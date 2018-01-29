@@ -1,5 +1,8 @@
 [[Home]]
 
+* Facilities
+  * [Email](Email "popup")
+  * [Team-Based-Messaging-App](Team-Based-Messaging-App "popup")
 * General Design
   * [API Design](API-Design "popup")
   * [Git Branch Definition](Git-Branch "popup")
