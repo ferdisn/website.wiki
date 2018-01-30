@@ -14,4 +14,4 @@
   * [Member Management](Member-Management "popup")
     * [Rights Management](Rights-Management "popup")
   * [Event Management](Event-Management "popup")
-  * [www.paragita.com Jekyll-based](paragita-www-jekyll "popup")
+  * [www.paragita.com Jekyll-based](Alternatif-Pengelolaan-Situs-www.paragita.com-dengan-Static-Site-Generator-Jekyll "popup")
