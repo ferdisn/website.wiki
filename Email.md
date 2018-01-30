@@ -10,6 +10,8 @@ So, tantangannya dengan layanan eksisting:
 Okay, usually email goes hand in hand with calendaring dan contact.
 So what? Baikal already exists but no way to ask user to install CardDAV-Sync and CalDAV-Sync to their phone, mind you, they're paid apps. iOS users are in luck, DAV thingy is built-in. Apalagi minta mereka semua seragam pakai thunderbird.
 
+Baikal dan upstreamnya sabre/* akan EOL. Probably better find another way to store Card and Cal things.
+
 OTOH, mungkin anak-anak ini blm mengutilisasi fitur kalender, jadi masih bisa cari alternatif yang bisa bertahan long term.
 
 http://pjrlost.blogspot.co.id/2012/11/smtp-delivery-to-two-mail-servers-via.html
