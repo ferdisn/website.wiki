@@ -15,3 +15,7 @@
     * [Rights Management](Rights-Management "popup")
   * [Event Management](Event-Management "popup")
   * [www.paragita.com Jekyll-based](Alternatif-Pengelolaan-Situs-www.paragita.com-dengan-Static-Site-Generator-Jekyll "popup")
+
+Others
+
+* [Links to read](Links "popup")
