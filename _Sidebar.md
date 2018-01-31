@@ -19,3 +19,4 @@
 Others
 
 * [Links to read](Links "popup")
+* [Costs to maintain](Costs "popup")
