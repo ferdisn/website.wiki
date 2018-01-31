@@ -8,7 +8,7 @@
 # For Personal
 | Item | Cost | Ref |
 | - | - | - |
-| **Domains :**<br>ferdi.id<br>ferdi.co.de <sup><sub>deprecated</sub></sup><br>pojoksantai.com<br>bayupradika.com | Price :<br>200rb<br>130rb<br>130rb<br>130rb | *yearly*, ref [here](https://idwebspace.com/domain-murah.php) soon move to [here] |(https://www.rumahweb.com/domain-murah/) |
+| **Domains :**<br>ferdi.id<br>ferdi.co.de <sup><sub>deprecated</sub></sup><br>pojoksantai.com<br>bayupradika.com | Price :<br>200rb<br>130rb<br>130rb<br>130rb | *yearly*, ref [here](https://idwebspace.com/domain-murah.php) soon move to [here](https://www.rumahweb.com/domain-murah/) |
 | **G Suite :**<br>ferdi@gsuite.pojoksantai.com | USD 2,5 | *monthly* ga kepake, sekadar admin account |
 
 
