@@ -22,3 +22,6 @@ gedein ukuran mail
 ***
 connect SSH Tunnel untuk PgAdmin `ssh -L 5433:localhost:5432 root_bellatrix`
 
+https://wiki.gentoo.org/wiki/Complete_Virtual_Mail_Server/Postfix_to_Database
+
+http://shirkerphp.blogspot.co.id/2013/10/howto-rebuild-postfix-with.html
