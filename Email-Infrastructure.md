@@ -20,4 +20,5 @@ opportunistic di port 25
 
 gedein ukuran mail
 ***
+connect SSH Tunnel untuk PgAdmin `ssh -L 5433:localhost:5432 root_bellatrix`
 
