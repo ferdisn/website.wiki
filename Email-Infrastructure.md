@@ -27,3 +27,5 @@ https://wiki.gentoo.org/wiki/Complete_Virtual_Mail_Server/Postfix_to_Database
 http://shirkerphp.blogspot.co.id/2013/10/howto-rebuild-postfix-with.html
 
 reject_unknown_client akan menolak semua mail dari IP yang tidak punya PTR record. Simsalabim berkurang drastis.
+
+variable untuk setting query postfix http://www.postfix.org/pgsql_table.5.html
