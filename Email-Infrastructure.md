@@ -31,3 +31,25 @@ reject_unknown_client akan menolak semua mail dari IP yang tidak punya PTR recor
 variable untuk setting query postfix http://www.postfix.org/pgsql_table.5.html
 
 REASSIGN OWNED https://www.postgresql.org/docs/8.2/static/sql-reassign-owned.html buat mindahin right ke user yang bener
+
+# Dovecot Password Integration (dengan ini email yang disetup di Laravel beserta passwordnya akan berlaku utk otentikasi email dan alamatnya
+
+Silakan disuling, banyak banget infonya.
+
+https://wiki2.dovecot.org/HowTo/DovecotPostgresql basicnya
+https://wiki.dovecot.org/AuthDatabase/SQL
+
+https://wiki.dovecot.org/Authentication/PasswordSchemes password encryption
+
+https://www.christianroessler.net/tech/2014/auth-log-fix-pam-unix-dovecot-auth-error.html pam_db interfering
+
+debugging dovecot https://wiki.dovecot.org/Debugging/Authentication
+
+variables in sql query https://wiki.dovecot.org/Variables
+
+Blowfish not in glibc of RHEL, jadi, Laravel via PHP generate versi SHA512 khusus untuk dovecot. Laravel tetap di Blowfish.
+
+this is the most direct answer https://mad9scientist.com/dovecot-password-creation-php/
+
+bcrypt support in Red Hat https://access.redhat.com/articles/1519843
+
