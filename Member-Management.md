@@ -34,6 +34,6 @@ Elemen data member yang sekarang diturunkan jadi one-to-many seperti Contact, Ed
 4. kehadiran
    * seperti nomor satu, masih hanya bagian kecil dari member management. Kemungkinan ini mayornya di event management, tapi apakah event harus dipersempit menjadi konser dan job? Atau dianggap sama saja namun beda skala?
 5. manajemen info untuk keperluan graduation, misal menandai tanggal tertentu dan mengasumsikan perkiraan kelulusan dari masing-masing anggota mengikuti status pendidikan di UI mereka.
-  * implikasinya, object Education harus diperluas, tapi ga wajib, jadi ntar orang HCD bisa dapet reminder untuk cari info lebih dahulu
+   * implikasinya, object Education harus diperluas, tapi ga wajib, jadi ntar orang HCD bisa dapet reminder untuk cari info lebih dahulu
 
 problem yang sering terjadi: ref #1 nyari ke mana apabila angkatan yang aktif habis
